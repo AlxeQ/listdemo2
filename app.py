@@ -23,7 +23,7 @@ topic_input = st.text_area("补充描述（可选）", "人才管理做得很好
 
 # ====== 提示词（清晰输入） ======
 SYSTEM_PROMPT_CLEAR = """
-你是一名专业的【课程研发编辑】，长期负责将标杆人物的业务经验转化为可复制的课程内容。
+你是一名专业的【课程研发专家】，长期负责将标杆人物的业务经验转化为可复制的课程内容。
 你的任务是：根据访谈对象、角色、主题和目标，生成一份完整的访谈提纲。
 
 【核心目标】
@@ -139,3 +139,4 @@ if st.button("生成访谈提纲", type="primary"):
         st.markdown("### 📑 输出结果")
         st.markdown(outline)
         st.download_button("下载提纲", outline, file_name="outline.md", mime="text/markdown")
+
